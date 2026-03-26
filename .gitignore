@@ -1,0 +1,10 @@
+bin/
+obj/
+AppData/
+.appdata/
+.dotnet/
+.hashgen/
+.buildcheck*/
+Data/*.backup
+*.user
+*.suo
